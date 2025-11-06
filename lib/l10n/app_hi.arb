@@ -1,0 +1,21 @@
+{
+  "@@locale": "hi",
+  "appTitle": "मेरा ऐप",
+  "hello": "नमस्ते",
+  "welcome_message": "स्वागत है, {name}!",
+  "@welcome_message": {
+    "description": "उपयोगकर्ता के नाम के साथ स्वागत संदेश"
+  },
+  "logout": "लॉगआउट",
+  "@logout": {
+    "description": "लॉगआउट बटन का टेक्स्ट"
+  },
+  "settings": "सेटिंग्स",
+  "@settings": {
+    "description": "सेटिंग्स पेज का शीर्षक"
+  },
+  "change_language": "भाषा बदलें",
+  "@change_language": {
+    "description": "भाषा बदलने का विकल्प"
+  }
+}

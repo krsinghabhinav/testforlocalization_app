@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appTitle": "My App",
+  "hello": "Hello",
+  "welcome_message": "Welcome, {name}!",
+  "@welcome_message": {
+    "description": "Welcome message with user name"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  "change_language": "Change Language",
+  "@change_language": {
+    "description": "Option to change the language"
+  }
+}
